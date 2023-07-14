@@ -1,4 +1,4 @@
-## Welcome to the pointstorm wiki!
+## Pointstorm
 
 Pointstorm is a Python library which enables the creation of vector embeddings on real-time data. Some possible use-cases include:
 - Performing sentiment analysis from social media buzz
